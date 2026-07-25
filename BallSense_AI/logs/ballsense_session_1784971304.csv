@@ -1,0 +1,2 @@
+Timestamp,FPS,Latency_ms,Confidence,Smoothed_Confidence,Pos_X,Pos_Y,Movement_Direction,Speed_px_s,Runtime_sec
+1784971304.82,6.9,0.0,0.6,0.6,150,150,STATIONARY,0.0,0.1
